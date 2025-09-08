@@ -18,3 +18,5 @@ jobs:
       endpoint_id: "ENDPOINT_ID"
     secrets: inherit
 ```
+
+See [blog post](https://lucaschmid.net/blog/runpod-deploy) for more examples.
